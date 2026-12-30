@@ -639,6 +639,7 @@ class Orders(Stream):
                     id
                     vendor
                     quantity
+                    currentQuantity
                     title
                     requiresShipping
                     originalTotalSet {

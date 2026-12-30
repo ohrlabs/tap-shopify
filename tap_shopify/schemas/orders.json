@@ -1293,6 +1293,12 @@
               "number"
             ]
           },
+          "currentQuantity": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
           "title": {
             "type": [
               "null",
